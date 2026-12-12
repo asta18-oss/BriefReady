@@ -1,0 +1,4 @@
+@media(max-width:850px){.hero,.auth,.feats{grid-template-columns:1fr}.users{grid-template-columns:1fr 1fr}.side{padding:28px}.sheet{display:none}section{padding:56px 0}
+.menu{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);padding:20px 4%;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.links.open{display:flex}}
+@media(max-width:560px){.chips,.users{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

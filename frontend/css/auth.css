@@ -1,0 +1,10 @@
+.auth{display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+.side{background:var(--p);color:#fff;padding:48px;display:flex;flex-direction:column;justify-content:center;gap:24px}.side .logo{color:#fff}
+.sheet{background:#fff;color:var(--ink);border-radius:14px;padding:22px;max-width:380px;transform:rotate(-2deg)}
+.panel{display:flex;align-items:center;justify-content:center;padding:32px}
+form{width:min(400px,100%)}label{display:block;font-weight:700;margin-top:14px}
+input:not([type=checkbox]){width:100%;padding:12px;border:1px solid #CDBBAA;border-radius:10px;font:inherit;background:#fff}
+input[aria-invalid=true]{border-color:var(--bad)}.err{color:var(--bad);font-size:.9rem;display:block;min-height:1.3em}
+.check{display:flex;gap:8px;align-items:center;font-weight:400}form .btn{width:100%;margin:12px 0}
+.link{background:none;border:0;color:var(--s);font:inherit;text-decoration:underline;cursor:pointer}
+meter{width:100%}
