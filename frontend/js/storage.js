@@ -12,7 +12,7 @@ const Session={
 
 // Same origin by default. To point the pages at an API on another origin run, in the console:
 //   localStorage.setItem('br_api','"http://localhost:5000/api"')
-const API_BASE=Store.get('api')||'/api';
+const API_BASE=Store.get('api')||'https://briefready-backend-7ffh.onrender.com/api';
 class ApiError extends Error{constructor(status,message,details){super(message);this.status=status;this.details=details}}
 const Api={
   async call(method,path,body){
